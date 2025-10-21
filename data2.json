@@ -1,0 +1,26 @@
+[
+    {
+        "id":1,
+        "img":"https://i.pinimg.com/1200x/ff/da/5e/ffda5ef54b1d70894af6dca30f3aa58c.jpg",
+        "name":"Cinamon Roll",
+        "price":"10$"
+    },
+    {
+        "id":2,
+        "img":"https://i.pinimg.com/1200x/c9/05/c7/c905c7e4d57e5db90d23bf962a5ba037.jpg",
+        "name":"My melody",
+        "price":"10$"
+    },
+    {
+        "id":3,
+        "img":"https://i.pinimg.com/1200x/94/47/a5/9447a55099323525551cec2211a9202b.jpg",
+        "name":"Kurumi",
+        "price":"10$"
+    },
+    {
+        "id":4,
+        "img":"https://i.pinimg.com/1200x/29/3b/45/293b4596feba68a920b7a90cb4750c0e.jpg",
+        "name":"Hello Kitty",
+        "price":"10$"
+    }
+]
